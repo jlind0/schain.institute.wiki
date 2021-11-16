@@ -40,5 +40,7 @@ Then write up a detailed analysis of the results.
 
 ## Communications
 [WhatsApp Research Group](https://chat.whatsapp.com/IPZbeigXgLE5fMMM79gemL)
+
 [LinkedIn-Chat Research Feed](https://www.linkedin.com/chat/nfdcy9fhzd2e)
+
 Contact Jason L. Lind for access to Command OPS.
